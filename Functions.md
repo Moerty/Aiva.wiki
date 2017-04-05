@@ -1,3 +1,8 @@
+## General
+* Viewer overview
+* Dashboard (stream settings)
+* Chat
+
 ## Auction
 * Name from auction
 * Command
