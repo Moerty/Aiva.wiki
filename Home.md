@@ -1,1 +1,1 @@
-Welcome to the BlackBoxBot wiki!
+Welcome to the AivaBot wiki!
