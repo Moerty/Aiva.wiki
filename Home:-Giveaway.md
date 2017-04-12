@@ -1,4 +1,4 @@
-![Auction](http://static.moerty.de/Auction.PNG)
+![Giveaway](http://static.moerty.de/Giveaway.PNG)
 
 # Functions:
 * **Filter**:
