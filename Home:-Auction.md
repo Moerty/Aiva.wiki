@@ -1,4 +1,4 @@
-![Auction](http://static.moerty.de/Auction.png)
+![Auction](http://static.moerty.de/Auction2.PNG)
 
 # Functions:
 * **Custom Command**:
