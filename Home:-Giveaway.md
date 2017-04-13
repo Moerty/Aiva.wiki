@@ -6,7 +6,7 @@
 	* Viewer
 	* Admin
 	* Sub
-* **Registred users**
-* **Subluck 1-10**
-* **See winners**
+* **Registred Users**
+* **Sub-Luck 1-10**
+* **See Winners**
 * **Double profit on/off**
