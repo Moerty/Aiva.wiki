@@ -10,4 +10,4 @@
 You can activate a ticket auction.
 One ticket costs X currency.
 
-Example: You select that one ticket costs 5 currency. The viewer wants join the auction with 5 tickets and he paid 25 currency. (5 tickets * 5 currency = 25 currency)
+Example: You select that one ticket equals 5 currency. The viewer wants to join the auction with 5 tickets so he pays 25 currency. (5 Tickets * 5 Currency = 25 Currency)
