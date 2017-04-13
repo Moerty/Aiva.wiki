@@ -1,43 +1,41 @@
 ## General
-* Viewer overview
-* Dashboard (stream settings)
+* Viewer Overview
+* Dashboard (Streamsettings)
 * Chat
 
 ## Auction
-* Name from auction
-* Command
-* OPTIONAL: Ticketauction
+* Auctionname
+* Commands
+* OPTIONAL: Ticketauction/Currencyauction
 
 ## Giveaway
-* Admin
-* Mod
-* Sub
+
 * Subluck 1x - 10x
-* Viewer
-* No double winner
+* Adjustable competitors, including Admin, Mod, Sub, Staff
+* Winner can not win twice in a row
 
 ## Songrequest
 * Command
-* Honor Requester
-* Delete song
-* Play song
+* Honor Requester Function
+* Delete Song
+* Play Song
 
 ## Voting
-* Name voting
-* Command
-* Option1 - Option8
-* Pie chart
-* Bar chart
-* Doughnut chart
+* Votingname
+* Commands
+* Up to 8 Option to vote for 
+* Pie Chart
+* Bar Chart
+* Doughnut Chart
 
 ## Currency
-* Add currency after a specific time
-* Show Users currency
+* Adds currency after a specific time when activ in chat
+* Shows Users Currency
 
 ## Bets
-* Command
-* Time Bet is started
-* Payout
+* Commands
+* Time bet started
+* Payoutbutton
 
 
 ## Games
