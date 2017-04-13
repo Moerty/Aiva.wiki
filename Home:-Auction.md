@@ -2,9 +2,9 @@
 
 # Functions:
 * **Custom Command**:
-* **Auction with currency**
-* **Auction with tickets**
-* **List of all signed viewers**
+* **Auction with Currency**
+* **Auction with Tickets**
+* **List of all signed Viewers**
 
 # Auction with tickets
 You can activate a ticket auction.
