@@ -2,5 +2,10 @@
 
 # Functions:
 * **Custom Command**:
-* **Custom Betslength**
-* **Barchart**
+* **Repeat X minutes that Songrequest is available / open**
+* **Connection to YouTube**
+* **Double click to play Song**
+
+
+# Menu
+![Menu](http://static.moerty.de/SongrequestMenu.png)
